@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Маникюр с покрытием на 3–4 недели — Анна Власова, Иркутск</title>
+  <meta name="description" content="Частная студия маникюра: стерильность видна на каждом шаге, цена известна до записи, покрытие держится 3–4 недели.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="#top">
+        <img class="logo__avatar" src="../img/master.jpg" alt="Анна Власова — мастер маникюра">
+        <span>
+          <span class="logo__name">Анна Власова</span>
+          <span class="logo__sub">мастер маникюра</span>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="#prices">Цены</a>
+        <a href="#sterile">Стерильность</a>
+        <a href="#works">Работы</a>
+        <a href="#about">Обо мне</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a href="#quiz" class="btn btn--small">Записаться</a>
+    </div>
+  </header>
+
+  <!-- Первый экран -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <p class="label">Иркутск · частная студия маникюра</p>
+        <h1>Маникюр с покрытием на 3–4 недели</h1>
+        <p class="hero__lead">
+          Маникюр как маленький ритуал: час тишины, аккуратные кутикулы и покрытие,
+          которое держится 3–4 недели. Стерильность вижу я — и видите вы:
+          пакет с инструментами вскрывается при вас.
+        </p>
+        <ul class="hero__points">
+          <li>Автоклав класса B и крафт-пакеты</li>
+          <li>Цена известна до записи</li>
+          <li>Один клиент — одно окно, без спешки</li>
+        </ul>
+        <div class="hero__actions">
+          <a href="#quiz" class="btn">Записаться онлайн</a>
+          <a href="#prices" class="link-arrow">Смотреть цены</a>
+        </div>
+      </div>
+      <div class="hero__media">
+        <img src="../img/hero.jpg" alt="Аккуратный нюдовый маникюр" loading="eager">
+        <div class="hero__badge">
+          <span class="hero__badge-num">4,9</span>
+          <span class="hero__badge-text">рейтинг на картах<br>по 120+ отзывам</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Квиз-калькулятор -->
+  <section class="quiz" id="quiz">
+    <div class="container">
+      <div class="quiz__card">
+        <div class="quiz__head">
+          <h2>Сколько стоит ваш маникюр?</h2>
+          <p>Три вопроса — и цена известна. Без звонка и «уточним на месте».</p>
+        </div>
+        <div class="quiz__progress"><span id="quizBar"></span></div>
+
+        <div class="quiz__step is-active" data-step="1">
+          <h3>1. Что делаем?</h3>
+          <div class="quiz__options">
+            <button type="button" class="quiz__option" data-price="2500" data-name="Маникюр с покрытием гель-лак">
+              <strong>Маникюр + покрытие</strong><span>2 500 ₽</span>
+            </button>
+            <button type="button" class="quiz__option" data-price="3200" data-name="Маникюр с укреплением ногтей">
+              <strong>Маникюр + укрепление</strong><span>3 200 ₽</span>
+            </button>
+            <button type="button" class="quiz__option" data-price="3800" data-name="Наращивание ногтей">
+              <strong>Наращивание</strong><span>3 800 ₽</span>
+            </button>
+            <button type="button" class="quiz__option" data-price="3000" data-name="Педикюр с покрытием">
+              <strong>Педикюр + покрытие</strong><span>3 000 ₽</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="quiz__step" data-step="2">
+          <h3>2. Какое покрытие?</h3>
+          <div class="quiz__options">
+            <button type="button" class="quiz__option" data-price="0" data-name="однотонное покрытие">
+              <strong>Однотонное</strong><span>включено</span>
+            </button>
+            <button type="button" class="quiz__option" data-price="500" data-name="френч или лунный дизайн">
+              <strong>Френч / лунный</strong><span>+500 ₽</span>
+            </button>
+            <button type="button" class="quiz__option" data-price="700" data-name="дизайн ручной росписью">
+              <strong>Роспись / арт</strong><span>+700 ₽</span>
+            </button>
+            <button type="button" class="quiz__option" data-price="400" data-name="втирка или стемпинг">
+              <strong>Втирка / стемпинг</strong><span>+400 ₽</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="quiz__step" data-step="3">
+          <h3>3. Когда удобно?</h3>
+          <div class="quiz__options">
+            <button type="button" class="quiz__option" data-price="0" data-name="в будний день">
+              <strong>Будни</strong><span>10:00–20:00</span>
+            </button>
+            <button type="button" class="quiz__option" data-price="0" data-name="в субботу">
+              <strong>Суббота</strong><span>10:00–18:00</span>
+            </button>
+            <button type="button" class="quiz__option" data-price="0" data-name="в ближайшее свободное окно">
+              <strong>Ближайшее окно</strong><span>предложу время</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="quiz__step quiz__result" data-step="4">
+          <p class="quiz__result-label">Ваша стоимость</p>
+          <p class="quiz__price" id="quizPrice">2 500 ₽</p>
+          <p class="quiz__summary" id="quizSummary"></p>
+          <form class="quiz__form" id="quizForm">
+            <input type="tel" name="phone" placeholder="Телефон или @ник" required>
+            <button type="submit" class="btn">Записаться на это время</button>
+          </form>
+          <p class="quiz__note">Демо: заявка не отправляется. На боевом сайте кнопка ведёт в мессенджер мастера.</p>
+          <button type="button" class="link-arrow" id="quizReset">Пройти ещё раз</button>
+        </div>
+
+        <div class="quiz__foot">
+          <span class="quiz__stepnum" id="quizStepNum">Шаг 1 из 3</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Цены -->
+  <section class="section" id="prices">
+    <div class="container">
+      <p class="label">Цены</p>
+      <h2>Стоимость открыта — по каждой услуге</h2>
+      <div class="prices">
+        <div class="price-card">
+          <h3>Маникюр + покрытие</h3>
+          <p class="price-card__desc">Аппаратный или комбинированный, выравнивание, гель-лак</p>
+          <p class="price-card__price">2 500 ₽</p>
+          <span class="price-card__time">≈ 1,5–2 часа</span>
+        </div>
+        <div class="price-card">
+          <h3>Укрепление ногтей</h3>
+          <p class="price-card__desc">Гель или полигель под покрытие — для тонких ногтей</p>
+          <p class="price-card__price">3 200 ₽</p>
+          <span class="price-card__time">≈ 2 часа</span>
+        </div>
+        <div class="price-card">
+          <h3>Наращивание</h3>
+          <p class="price-card__desc">Любая форма и длина, коррекция в комплекте не нужна</p>
+          <p class="price-card__price">3 800 ₽</p>
+          <span class="price-card__time">≈ 2,5 часа</span>
+        </div>
+        <div class="price-card">
+          <h3>Педикюр + покрытие</h3>
+          <p class="price-card__desc">Медицинский аппаратный, обработка стоп и пальцев</p>
+          <p class="price-card__price">3 000 ₽</p>
+          <span class="price-card__time">≈ 2 часа</span>
+        </div>
+      </div>
+      <p class="section__note">Дизайн: френч +500 ₽, роспись +700 ₽, втирка +400 ₽. Снятие чужой работы — 300 ₽.</p>
+    </div>
+  </section>
+
+  <!-- Стерильность -->
+  <section class="section section--tint" id="sterile">
+    <div class="container split">
+      <div class="split__media">
+        <img src="../img/sterile.jpg" alt="Мастер раскладывает стерильные инструменты, рядом автоклав" loading="lazy">
+      </div>
+      <div class="split__text">
+        <p class="label">Стерильность</p>
+        <h2>Видна на каждом шаге — не на словах</h2>
+        <ul class="check-list">
+          <li><strong>Автоклав класса B</strong> — тот же тип стерилизации, что в медицинских кабинетах</li>
+          <li><strong>Крафт-пакеты с индикатором</strong> — вскрываю пакет при вас, перед сеансом</li>
+          <li><strong>УФ-камера хранения</strong> — инструменты лежат в стерильности до следующего визита</li>
+          <li><strong>Одноразовые пилки и файлы</strong> — уходят с вами после визита или утилизируются</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Работы -->
+  <section class="section" id="works">
+    <div class="container">
+      <p class="label">Работы</p>
+      <h2>Фото моих работ — не из Pinterest</h2>
+      <p class="section__lead">Каждое фото снято в студии после сеанса. Никаких чужих картинок.</p>
+      <div class="works">
+        <figure class="works__item"><img src="../img/work-1.jpg" alt="Френч на миндальной форме" loading="lazy"><figcaption>Френч · миндаль</figcaption></figure>
+        <figure class="works__item"><img src="../img/work-2.jpg" alt="Бордовый маникюр на квадратной форме" loading="lazy"><figcaption>«Вишня» · квадрат</figcaption></figure>
+        <figure class="works__item"><img src="../img/work-3.jpg" alt="Нежный дизайн с росписью цветов" loading="lazy"><figcaption>Роспись · овал</figcaption></figure>
+        <figure class="works__item"><img src="../img/work-4.jpg" alt="Классический красный маникюр" loading="lazy"><figcaption>Классика · красный</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- О мастере -->
+  <section class="section section--tint" id="about">
+    <div class="container split split--rev">
+      <div class="split__media">
+        <img src="../img/hero.jpg" alt="Руки с нюдовым маникюром в студии" loading="lazy">
+      </div>
+      <div class="split__text">
+        <p class="label">Обо мне</p>
+        <h2>Анна — мастер с медицинским образованием</h2>
+        <p>
+          Работаю с 2019 года, за это время — более 5 000 сеансов. Сначала получила
+          медицинское образование, потом пошла в ногтевую эстетику: поэтому для меня
+          здоровье ногтей важнее «сделать и забыть».
+        </p>
+        <p>
+          Не работаю «на поток»: в день — не больше четырёх клиентов, чтобы каждому
+          хватило времени и внимания. Если ногти нуждаются в лечении, сначала
+          предложу уход, а не покрытие.
+        </p>
+        <ul class="facts">
+          <li><span>5 000+</span>сеансов за 7 лет</li>
+          <li><span>3–4 нед</span>носки покрытия</li>
+          <li><span>4 клиента</span>максимум в день</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <section class="section" id="contacts">
+    <div class="container contacts">
+      <div>
+        <p class="label">Контакты</p>
+        <h2>Студия в Иркутске</h2>
+        <ul class="contact-list">
+          <li><span>Адрес</span>ул. Марии Ульяновой, 10 — студия «Север»</li>
+          <li><span>Часы</span>ежедневно 10:00–20:00</li>
+          <li><span>Телефон</span><a href="tel:+79025550107">+7 902 555-01-07</a></li>
+          <li><span>Запись</span><a href="#quiz">онлайн-форма выше</a> или мессенджер</li>
+        </ul>
+      </div>
+      <div class="contacts__cta">
+        <h3>Ближайшее свободное окно</h3>
+        <p>Обычно запись открыта на 3–4 дня вперёд. Вечерние часы (18:00–20:00) разбирают первыми.</p>
+        <a href="#quiz" class="btn">Занять окно</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>Анна Власова · мастер маникюра · Иркутск</p>
+      <p>Демо-сайт: имена, цены, адрес и телефон — нейтральные заглушки, заменяются данными заказчика.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
